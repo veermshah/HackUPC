@@ -12,7 +12,7 @@ export async function POST(req: Request) {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
-                    "x-api-key": "sh967490139224896692439644109194", // Updated header
+                    "x-api-key": process.env.SKYSCANNER_API_KEY ?? "", // Updated header
                 },
                 body: JSON.stringify(body),
             }

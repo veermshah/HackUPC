@@ -28,7 +28,7 @@ import "slick-carousel/slick/slick-theme.css";
 //         const fetchPhotos = async () => {
 //             if (!result?.destinos_sugeridos) return;
 
-//             const ACCESS_KEY = "vSKfV-0HWtFhhhYwaERpT_O6TqYt2bXnsHM4BingwKU";
+//             const ACCESS_KEY = process.env.NEXT_PUBLIC_UNSPLASH_ACCESS_KEY;
 //             const urls: { [key: number]: string } = {};
 
 //             for (let i = 0; i < result.destinos_sugeridos.length; i++) {
@@ -158,7 +158,7 @@ export default function TripResultPage() {
         const fetchPhotos = async () => {
             if (!result?.destinos_sugeridos) return;
 
-            const ACCESS_KEY = "vSKfV-0HWtFhhhYwaERpT_O6TqYt2bXnsHM4BingwKU";
+            const ACCESS_KEY = process.env.NEXT_PUBLIC_UNSPLASH_ACCESS_KEY;
             const urls: { [key: number]: string } = {};
 
             for (let i = 0; i < result.destinos_sugeridos.length; i++) {

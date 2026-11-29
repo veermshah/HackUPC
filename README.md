@@ -11,4 +11,15 @@ Each friend fills in a short form with their interests, budget and free dates. G
 - MongoDB for users and group preferences
 - Gemini API for the trip recommendations
 
+## Run it
+
+```
+cd frontend
+cp .env.example .env.local
+npm install
+npm run dev
+```
+
+Fill in `.env.local` with your own Auth0, MongoDB, Gemini, Skyscanner and Unsplash keys. Keys are read from environment variables, so never commit `.env.local`.
+
 [Devpost](https://devpost.com/software/a-wk0ple) · [Demo video](https://www.youtube.com/watch?v=Wjn4VzHQaKI)
